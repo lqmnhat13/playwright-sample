@@ -1,0 +1,22 @@
+{
+  "name": "playwright-sample-for-manual-tester",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Du an Playwright mau cho Manual Tester hoc UI va API automation",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:api": "playwright test tests/api",
+    "test:web": "playwright test tests/ui",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "start": "node app/server.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}

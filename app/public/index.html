@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Playwright Todo Lab</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <p class="eyebrow">PLAYWRIGHT PRACTICE LAB</p>
+      <h1>Danh sách học Automation</h1>
+      <p class="subtitle">Ứng dụng nhỏ để luyện UI test và API test.</p>
+
+      <form id="task-form">
+        <label for="task-title">Tên công việc</label>
+        <div class="form-row">
+          <input id="task-title" name="task-title" placeholder="Ví dụ: Học assertion" />
+          <button type="submit">Thêm công việc</button>
+        </div>
+        <p id="error-message" class="error" role="alert"></p>
+      </form>
+
+      <section aria-labelledby="task-heading">
+        <div class="section-heading">
+          <h2 id="task-heading">Công việc</h2>
+          <span id="task-count" aria-live="polite"></span>
+        </div>
+        <ul id="task-list"></ul>
+      </section>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
